@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k">3835. Count Subarrays With Cost Less Than or Equal to K</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>, and an integer <code>k</code>.</p>
+<h2><a href="https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k">4211. Count Subarrays With Cost Less Than or Equal to K</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>, and an integer <code>k</code>.</p>
 
 <p>For any <span data-keyword="subarray-nonempty">subarray</span> <code>nums[l..r]</code>, define its <strong>cost</strong> as:</p>
 
