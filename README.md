@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2540-minimum-common-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/dhairyagemini/leetcode-solutions/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -309,10 +310,12 @@ A collection of LeetCode questions to ace the coding interview!
 | [0950-reveal-cards-in-increasing-order](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/dhairyagemini/leetcode-solutions/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/dhairyagemini/leetcode-solutions/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
