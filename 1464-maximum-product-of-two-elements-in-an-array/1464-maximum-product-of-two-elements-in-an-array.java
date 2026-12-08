@@ -1,12 +1,17 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        Arrays.sort(nums);
+        PriorityQueue<Integer>maxHeap=new PriorityQueue<>(Collections.reverseOrder());
         int sum=0;
-        for(int i=1;i<nums.length;i++){
-          int get1=nums[i-1]-1;
-          int get2=nums[i]-1;
-          sum=get1*get2;
+        for(int n:nums){
+            maxHeap.offer(n);
+            
         }
+      int first = maxHeap.poll();
+      int second=maxHeap.peek();
+       sum=(first-1)*(second-1);
+        
+        
+
         return sum;
     }
 }
