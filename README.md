@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/dhairyagemini/leetcode-solutions/tree/main/2335-minimum-amount-of-time-to-fill-cups/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2540-minimum-common-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0973-k-closest-points-to-origin](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dhairyagemini/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/dhairyagemini/leetcode-solutions/tree/main/2335-minimum-amount-of-time-to-fill-cups/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0973-k-closest-points-to-origin](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1046-last-stone-weight/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/dhairyagemini/leetcode-solutions/tree/main/2335-minimum-amount-of-time-to-fill-cups/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/dhairyagemini/leetcode-solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -369,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0409-longest-palindrome](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [0621-task-scheduler](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/dhairyagemini/leetcode-solutions/tree/main/2335-minimum-amount-of-time-to-fill-cups/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
