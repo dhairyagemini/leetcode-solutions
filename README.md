@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0124-binary-tree-maximum-path-sum](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0647-palindromic-substrings](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0968-binary-tree-cameras](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 ## Stack
 |  |
 | ------- |
@@ -585,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0703-kth-largest-element-in-a-stream](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0938-range-sum-of-bst](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
+| [0968-binary-tree-cameras](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/dhairyagemini/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0687-longest-univalue-path](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0687-longest-univalue-path) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0938-range-sum-of-bst](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
+| [0968-binary-tree-cameras](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/dhairyagemini/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
@@ -661,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0703-kth-largest-element-in-a-stream](https://github.com/dhairyagemini/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0938-range-sum-of-bst](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
+| [0968-binary-tree-cameras](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/dhairyagemini/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/dhairyagemini/leetcode-solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -759,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0543-diameter-of-binary-tree](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0687-longest-univalue-path) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0968-binary-tree-cameras](https://github.com/dhairyagemini/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/dhairyagemini/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## String Matching
 |  |
